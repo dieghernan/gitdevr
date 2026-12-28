@@ -1,7 +1,5 @@
 #' Test documentation rendering
 #'
-#' @param x An unused value.
-#' @inherit ruler return
 #' @section Heading 1:
 #'
 #' Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
@@ -72,11 +70,14 @@
 #' consectetur. Risus at ultrices mi tempus imperdiet nulla malesuada
 #' pellentesque.
 #'
+#' @param x An unused value.
+#' @inherit ruler return
+#'
 #' @seealso [pkgdown::build_reference()] to render the reference pages and
 #'   [gitdevr-package] for an overview of the template.
 #' @family console
-#' @export
 #' @encoding UTF-8
+#' @export
 #'
 #' @examples
 #' test()
