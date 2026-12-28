@@ -28,6 +28,7 @@ keywords:
 - pkgdown-template
 - r
 - r-package
+- rstats
 references:
 - type: software
   title: 'R: A Language and Environment for Statistical Computing'

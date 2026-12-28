@@ -187,7 +187,7 @@
     },
     "SystemRequirements": null
   },
-  "keywords": ["pkgdown", "pkgdown-template", "r", "r-package"],
+  "keywords": ["pkgdown", "pkgdown-template", "r", "r-package", "rstats"],
   "fileSize": "414.881KB",
   "releaseNotes": "https://github.com/dieghernan/gitdevr/blob/main/NEWS.md",
   "readme": "https://github.com/dieghernan/gitdevr/blob/main/README.md",
