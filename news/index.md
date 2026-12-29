@@ -3,8 +3,8 @@
 ## gitdevr 0.0.0.9000
 
 - Inline links remain identifiable without color, keyboard focus is
-  visible and **diffviewer** text is readable in both modes. Footer
-  backgrounds now span the viewport between the small and medium
+  visible and **diffviewer** text is readable in light and dark modes.
+  Footer backgrounds now span the viewport between the small and medium
   breakpoints without horizontal overflow
   ([\#10](https://github.com/dieghernan/gitdevr/issues/10)).
 - Mobile navigation, sidebars, footers and copy buttons now follow the

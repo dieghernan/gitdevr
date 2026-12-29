@@ -1,6 +1,6 @@
-# Test documentation rendering
+# Sample documentation for testing rendering
 
-Test documentation rendering
+Sample documentation for testing rendering
 
 ## Usage
 

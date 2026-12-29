@@ -30,8 +30,10 @@ your repository (see the `install-quarto` parameter for more details).
 
 ## Limitations
 
-- Callouts are not currently supported
-  (<https://github.com/quarto-dev/quarto-cli/issues/9963>).
+- The callout examples in `test/quarto-features.qmd` use hand-written
+  HTML to test styling. They do not test whether **Quarto** renders
+  native callouts (see [Quarto issue
+  \#9963](https://github.com/quarto-dev/quarto-cli/issues/9963)).
 
 - **pkgdown** assumes that you are using [**Quarto** vignette
   style](https://quarto-dev.github.io/quarto-r/articles/hello.html), or
@@ -92,7 +94,7 @@ Figure 1: Cute puppies
 ### Equations
 
 \frac{\partial \mathrm C}{ \partial \mathrm t } + \frac{1}{2}\sigma^{2}
-\mathrm S^{2} \frac{\partial^{2} \mathrm C}{\partial \mathrm C^2} +
+\mathrm S^{2} \frac{\partial^{2} \mathrm C}{\partial \mathrm S^2} +
 \mathrm r \mathrm S \frac{\partial \mathrm C}{\partial \mathrm S}\\ =
 \mathrm r \mathrm C \tag{1}
 
@@ -122,6 +124,6 @@ Cross-references
 
 Footnotes
 
-Callouts
+Styling for HTML callouts
 
 [^1]: And here is the footnote.

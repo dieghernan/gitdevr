@@ -6,6 +6,7 @@ A 'pkgdown' template for my packages. This template is based on the
 
 ## Console and documentation helpers
 
+By default,
 [`ruler()`](https://dieghernan.github.io/gitdevr/reference/ruler.md)
 prints a ruler at the current console width.
 [`test()`](https://dieghernan.github.io/gitdevr/reference/test.md)

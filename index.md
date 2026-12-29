@@ -5,7 +5,7 @@
 **gitdevr** provides a custom [**pkgdown**](https://pkgdown.r-lib.org)
 template based on the [**GitDev**
 skin](https://dieghernan.github.io/chulapa/skins/gitdev) provided with
-the [**chulapa**](https://dieghernan.github.io/chulapa/) **Jekyll**
+the [**Chulapa**](https://dieghernan.github.io/chulapa/) **Jekyll**
 theme.
 
 See a preview of the template at
@@ -62,7 +62,6 @@ We recommend adding the following line to your `DESCRIPTION`:
 Config/Needs/website: dieghernan/gitdevr
 ```
 
-When you use [**r-lib
-actions**](https://github.com/r-lib/actions/tree/v2-branch/setup-r-dependencies)
-to deploy your site, **GitHub Actions** installs the package
-automatically.
+With this entry in `DESCRIPTION`, the
+[`r-lib/actions/setup-r-dependencies`](https://github.com/r-lib/actions/tree/v2-branch/setup-r-dependencies)
+action installs **gitdevr** when you set `needs: website`.

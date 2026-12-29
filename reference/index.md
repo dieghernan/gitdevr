@@ -7,7 +7,7 @@ Helpers for inspecting console output and reference page rendering.
 - [`ruler()`](https://dieghernan.github.io/gitdevr/reference/ruler.md) :
   Print a console ruler
 - [`test()`](https://dieghernan.github.io/gitdevr/reference/test.md) :
-  Test documentation rendering
+  Sample documentation for testing rendering
 
 ## About the package
 
