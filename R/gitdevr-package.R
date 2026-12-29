@@ -1,6 +1,6 @@
 #' @section Console and documentation helpers:
-#' [ruler()] prints a ruler at the current console width. [test()] provides
-#' sample documentation for testing rendering.
+#' By default, [ruler()] prints a ruler at the current console width.
+#' [test()] provides sample documentation for testing rendering.
 #' @seealso [pkgdown::build_site()] to build a website with the template.
 #' @keywords internal
 #' @encoding UTF-8

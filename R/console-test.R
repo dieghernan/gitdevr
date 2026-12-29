@@ -1,4 +1,4 @@
-#' Test documentation rendering
+#' Sample documentation for testing rendering
 #'
 #' @section Heading 1:
 #'

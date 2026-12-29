@@ -3,7 +3,7 @@
 \encoding{UTF-8}
 \name{test}
 \alias{test}
-\title{Test documentation rendering}
+\title{Sample documentation for testing rendering}
 \usage{
 test(x = 1)
 }
@@ -14,7 +14,7 @@ test(x = 1)
 \code{\link[base:NULL]{NULL}}, invisibly.
 }
 \description{
-Test documentation rendering
+Sample documentation for testing rendering
 }
 \section{Heading 1}{
 

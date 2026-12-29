@@ -13,8 +13,8 @@ A 'pkgdown' template for my packages. This template is based on the 'GitDev' ski
 }
 \section{Console and documentation helpers}{
 
-\code{\link[=ruler]{ruler()}} prints a ruler at the current console width. \code{\link[=test]{test()}} provides
-sample documentation for testing rendering.
+By default, \code{\link[=ruler]{ruler()}} prints a ruler at the current console width.
+\code{\link[=test]{test()}} provides sample documentation for testing rendering.
 }
 
 \seealso{

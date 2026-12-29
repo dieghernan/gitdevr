@@ -42,11 +42,9 @@ repository (see the `install-quarto` parameter for more details).
 
 ## Limitations
 
-<!-- FIXME: The unsupported callouts listed below conflict with the completed
-callouts item in the To-do section. Confirm which statement applies. -->
-
--   Callouts are not currently supported
-    (<https://github.com/quarto-dev/quarto-cli/issues/9963>).
+-   The callout examples in `test/quarto-features.qmd` use hand-written HTML
+    to test styling. They do not test whether **Quarto** renders native
+    callouts (see [Quarto issue #9963](https://github.com/quarto-dev/quarto-cli/issues/9963)).
 
 -   **pkgdown** assumes that you are using [**Quarto** vignette
     style](https://quarto-dev.github.io/quarto-r/articles/hello.html), or more
@@ -104,7 +102,7 @@ Cute puppies
 
 $$
 \frac{\partial \mathrm C}{ \partial \mathrm t } + \frac{1}{2}\sigma^{2} \mathrm S^{2}
-\frac{\partial^{2} \mathrm C}{\partial \mathrm C^2}
+\frac{\partial^{2} \mathrm C}{\partial \mathrm S^2}
   + \mathrm r \mathrm S \frac{\partial \mathrm C}{\partial \mathrm S}\ =
   \mathrm r \mathrm C
 $$ {#eq-black-scholes}
@@ -126,4 +124,4 @@ the behavior of financial derivatives, most commonly options.
 -   [x] Equations
 -   [x] Cross-references
 -   [x] Footnotes
--   [x] Callouts
+-   [x] Styling for HTML callouts
