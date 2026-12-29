@@ -1,37 +1,9 @@
 # Articles
 
-### Precomputed articles
+### Rendering examples
 
-Articles used to check precomputed **R Markdown** and **Quarto** output.
-
-- [Precomputed Quarto
-  vignette](https://dieghernan.github.io/gitdevr/articles/precompute-quarto.md):
-
-  Check how **pkgdown** handles a precomputed **Quarto** vignette.
-
-- [Precomputed R Markdown
-  vignette](https://dieghernan.github.io/gitdevr/articles/precompute.md):
-
-  Check how **pkgdown** handles a precomputed **R Markdown** vignette.
-
-### Menu examples
-
-Articles used to test dropdown menus in the article navbar.
-
-- [ggplot2
-  example](https://dieghernan.github.io/gitdevr/articles/menu/ggplot2.md):
-
-  Check how **pkgdown** renders **ggplot2** figures in article pages.
-
-- [Testing syntax
-  highlighter](https://dieghernan.github.io/gitdevr/articles/menu/highlight.md):
-
-  Check how **pkgdown** highlights **R** code blocks and inline syntax.
-
-### Rendering tests
-
-Articles used to inspect **pkgdown** rendering that cannot easily be
-tested automatically.
+Compare how **pkgdown** displays lists, code and output on pages of
+different lengths.
 
 - [Bullets](https://dieghernan.github.io/gitdevr/articles/test/bullets.md):
 
@@ -47,12 +19,6 @@ tested automatically.
   Check navigation and layout behavior for long article tables of
   contents.
 
-- [Reactable
-  example](https://dieghernan.github.io/gitdevr/articles/test/reactable.md):
-
-  Check **reactable** widgets and table styling inside **pkgdown**
-  articles.
-
 - [Output
   rendering](https://dieghernan.github.io/gitdevr/articles/test/rendering.md):
 
@@ -63,19 +29,9 @@ tested automatically.
 
   Check footer placement on short article pages.
 
-- [HTML
-  widgets](https://dieghernan.github.io/gitdevr/articles/test/widgets.md):
+### Quarto features
 
-  Check HTML widget rendering and layout inside **pkgdown** articles.
-
-- [Leaflet
-  example](https://dieghernan.github.io/gitdevr/articles/test/leaflet.md):
-
-  Check **leaflet** widgets styling inside **pkgdown** articles.
-
-### Quarto tests
-
-Articles used to inspect **Quarto** features and integration.
+Explore callouts, diagrams and equations in **Quarto** articles.
 
 - [Quarto
   vignettes](https://dieghernan.github.io/gitdevr/articles/test-quarto.md):
@@ -88,3 +44,51 @@ Articles used to inspect **Quarto** features and integration.
 
   Check **Quarto**-specific article features such as citations and
   shortcodes.
+
+### Interactive content
+
+Try interactive maps, tables and other HTML widgets.
+
+- [Leaflet
+  example](https://dieghernan.github.io/gitdevr/articles/test/leaflet.md):
+
+  Check **leaflet** widgets styling inside **pkgdown** articles.
+
+- [Reactable
+  example](https://dieghernan.github.io/gitdevr/articles/test/reactable.md):
+
+  Check **reactable** widgets and table styling inside **pkgdown**
+  articles.
+
+- [HTML
+  widgets](https://dieghernan.github.io/gitdevr/articles/test/widgets.md):
+
+  Check HTML widget rendering and layout inside **pkgdown** articles.
+
+### Navigation examples
+
+Explore how the navigation bar groups articles in a dropdown menu.
+
+- [ggplot2
+  example](https://dieghernan.github.io/gitdevr/articles/menu/ggplot2.md):
+
+  Check how **pkgdown** renders **ggplot2** figures in article pages.
+
+- [Testing syntax
+  highlighter](https://dieghernan.github.io/gitdevr/articles/menu/highlight.md):
+
+  Check how **pkgdown** highlights **R** code blocks and inline syntax.
+
+### Precomputed articles
+
+Compare precomputed output from **R Markdown** and **Quarto**.
+
+- [Precomputed Quarto
+  vignette](https://dieghernan.github.io/gitdevr/articles/precompute-quarto.md):
+
+  Check how **pkgdown** handles a precomputed **Quarto** vignette.
+
+- [Precomputed R Markdown
+  vignette](https://dieghernan.github.io/gitdevr/articles/precompute.md):
+
+  Check how **pkgdown** handles a precomputed **R Markdown** vignette.

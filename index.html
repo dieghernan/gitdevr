@@ -54,13 +54,13 @@
   <button class="nav-link dropdown-toggle" type="button" id="dropdown-articles" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Articles</button>
   <ul class="dropdown-menu" aria-labelledby="dropdown-articles">
 <li><hr class="dropdown-divider"></li>
+    <li><h6 class="dropdown-header" data-toc-skip>Navigation examples</h6></li>
+    <li><a class="dropdown-item" href="articles/menu/ggplot2.html">ggplot2 example</a></li>
+    <li><a class="dropdown-item" href="articles/menu/highlight.html">Testing syntax highlighter</a></li>
+    <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Precomputed</h6></li>
     <li><a class="dropdown-item" href="articles/precompute-quarto.html">Precomputed Quarto vignette</a></li>
     <li><a class="dropdown-item" href="articles/precompute.html">Precomputed R Markdown vignette</a></li>
-    <li><hr class="dropdown-divider"></li>
-    <li><h6 class="dropdown-header" data-toc-skip>Menu examples</h6></li>
-    <li><a class="dropdown-item" href="articles/menu/ggplot2.html">ggplot2 example</a></li>
-    <li><a class="dropdown-item" href="articles/menu/highlight.html">Testing syntax highlighter</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><a class="dropdown-item" href="articles/index.html">More articles...</a></li>
   </ul>
@@ -116,7 +116,31 @@
 <h2 id="overview">Overview<a class="anchor" aria-label="anchor" href="#overview"></a>
 </h2>
 <p><strong>gitdevr</strong> provides a custom <a href="https://pkgdown.r-lib.org" class="external-link"><strong>pkgdown</strong></a> template based on the <a href="https://dieghernan.github.io/chulapa/skins/gitdev" class="external-link"><strong>GitDev</strong> skin</a> provided with the <a href="https://dieghernan.github.io/chulapa/" class="external-link"><strong>Chulapa</strong></a> <strong>Jekyll</strong> theme.</p>
-<p>See a preview of the template at <a href="https://dieghernan.github.io/gitdevr/" class="uri">https://dieghernan.github.io/gitdevr/</a>.</p>
+<p>This site uses <strong>gitdevr</strong>. Try switching between light and dark modes in the navigation bar to see how the template adapts.</p>
+</div>
+<div class="section level2">
+<h2 id="features">Features<a class="anchor" aria-label="anchor" href="#features"></a>
+</h2>
+<ul>
+<li>
+<strong>Light and dark modes.</strong> Code blocks use the GitHub palette in light mode and One Dark in dark mode.</li>
+<li>
+<strong>Brand colors.</strong> The template uses <strong>brand.yml</strong> settings to coordinate colors across navigation menus, links and callouts.</li>
+<li>
+<strong>Quarto styles.</strong> Callout icons follow the site theme and brand colors.</li>
+<li>
+<strong>Accessibility.</strong> Keyboard focus is visible, links in text are underlined and animations respect reduced motion preferences.</li>
+</ul>
+</div>
+<div class="section level2">
+<h2 id="examples">Examples<a class="anchor" aria-label="anchor" href="#examples"></a>
+</h2>
+<ul>
+<li>Compare <a href="articles/test/code.html">code blocks</a> with <a href="articles/test/rendering.html">rendered output</a>.</li>
+<li>Explore <a href="articles/test/quarto-features.html">Quarto features</a>, including callouts, diagrams and equations.</li>
+<li>Try a <a href="articles/test/leaflet.html">Leaflet map</a> or an <a href="articles/test/reactable.html">interactive table</a>.</li>
+</ul>
+<p><a href="articles/index.html">Browse all articles</a> for more examples.</p>
 </div>
 <div class="section level2">
 <h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
@@ -160,7 +184,10 @@ Important
 <p>Do not use <code>default_assets: false</code> with this template. <strong>gitdevr</strong> relies on <strong>pkgdown</strong> assets and templates.</p>
 </div>
 </div>
-<p>We recommend adding the following line to your <code>DESCRIPTION</code>:</p>
+<div class="section level3">
+<h3 id="deployment">Deployment<a class="anchor" aria-label="anchor" href="#deployment"></a>
+</h3>
+<p>To install <strong>gitdevr</strong> when building your site with <strong>GitHub Actions</strong>, add this line to your package’s <code>DESCRIPTION</code>:</p>
 <div class="code-with-filename">
 <div class="code-with-filename-file">
 <pre><strong>DESCRIPTION</strong></pre>
@@ -168,6 +195,7 @@ Important
 </div>
 </div>
 <p>With this entry in <code>DESCRIPTION</code>, the <a href="https://github.com/r-lib/actions/tree/v2-branch/setup-r-dependencies" class="external-link"><code>r-lib/actions/setup-r-dependencies</code></a> action installs <strong>gitdevr</strong> when you set <code>needs: website</code>.</p>
+</div>
 </div>
 </div>
   </main><aside class="col-md-3"><div class="links">

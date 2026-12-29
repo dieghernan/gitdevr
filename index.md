@@ -8,8 +8,37 @@ skin](https://dieghernan.github.io/chulapa/skins/gitdev) provided with
 the [**Chulapa**](https://dieghernan.github.io/chulapa/) **Jekyll**
 theme.
 
-See a preview of the template at
-<https://dieghernan.github.io/gitdevr/>.
+This site uses **gitdevr**. Try switching between light and dark modes
+in the navigation bar to see how the template adapts.
+
+## Features
+
+- **Light and dark modes.** Code blocks use the GitHub palette in light
+  mode and One Dark in dark mode.
+- **Brand colors.** The template uses **brand.yml** settings to
+  coordinate colors across navigation menus, links and callouts.
+- **Quarto styles.** Callout icons follow the site theme and brand
+  colors.
+- **Accessibility.** Keyboard focus is visible, links in text are
+  underlined and animations respect reduced motion preferences.
+
+## Examples
+
+- Compare [code
+  blocks](https://dieghernan.github.io/gitdevr/articles/test/code.md)
+  with [rendered
+  output](https://dieghernan.github.io/gitdevr/articles/test/rendering.md).
+- Explore [Quarto
+  features](https://dieghernan.github.io/gitdevr/articles/test/quarto-features.md),
+  including callouts, diagrams and equations.
+- Try a [Leaflet
+  map](https://dieghernan.github.io/gitdevr/articles/test/leaflet.md) or
+  an [interactive
+  table](https://dieghernan.github.io/gitdevr/articles/test/reactable.md).
+
+[Browse all
+articles](https://dieghernan.github.io/gitdevr/articles/index.md) for
+more examples.
 
 ## Installation
 
@@ -54,7 +83,10 @@ Important
 Do not use `default_assets: false` with this template. **gitdevr**
 relies on **pkgdown** assets and templates.
 
-We recommend adding the following line to your `DESCRIPTION`:
+### Deployment
+
+To install **gitdevr** when building your site with **GitHub Actions**,
+add this line to your package’s `DESCRIPTION`:
 
     DESCRIPTION
 
