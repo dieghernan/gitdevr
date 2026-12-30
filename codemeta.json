@@ -188,7 +188,7 @@
     "SystemRequirements": null
   },
   "keywords": ["pkgdown", "pkgdown-template", "r", "r-package", "rstats"],
-  "fileSize": "414.983KB",
+  "fileSize": "410.955KB",
   "releaseNotes": "https://github.com/dieghernan/gitdevr/blob/main/NEWS.md",
   "readme": "https://github.com/dieghernan/gitdevr/blob/main/README.md",
   "contIntegration": "https://github.com/dieghernan/gitdevr/actions/workflows/check-simple.yaml",
