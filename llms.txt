@@ -171,7 +171,7 @@ Try interactive maps, tables and other HTML widgets.
 - [Leaflet
   example](https://dieghernan.github.io/gitdevr/articles/test/leaflet.md):
 
-  Check **leaflet** widgets styling inside **pkgdown** articles.
+  Check how **pkgdown** styles **leaflet** widgets in articles.
 
 - [Reactable
   example](https://dieghernan.github.io/gitdevr/articles/test/reactable.md):
@@ -193,8 +193,8 @@ Explore how the navigation bar groups articles in a dropdown menu.
 
   Check how **pkgdown** renders **ggplot2** figures in article pages.
 
-- [Testing syntax
-  highlighter](https://dieghernan.github.io/gitdevr/articles/menu/highlight.md):
+- [Syntax
+  highlighting](https://dieghernan.github.io/gitdevr/articles/menu/highlight.md):
 
   Check how **pkgdown** highlights **R** code blocks and inline syntax.
 

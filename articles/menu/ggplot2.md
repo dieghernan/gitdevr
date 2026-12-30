@@ -17,4 +17,4 @@ is on the horizontal axis and count is on the vertical axis. SUVs are
 the most common class, with 62 vehicles, while two-seaters are the least
 common, with 5. ](ggplot2_files/figure-html/setup-1.png)
 
-A ggplot2 image
+Vehicle counts by class.

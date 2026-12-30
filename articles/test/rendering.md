@@ -27,9 +27,11 @@ x
 #> [1] "a" "b" "c" "d"
 ```
 
-![Slices of bacon](bacon.jpg)
+![Close-up of uncooked bacon slices with alternating bands of meat and
+fat.](bacon.jpg)
 
-Slices of bacon
+Close-up of uncooked bacon slices with alternating bands of meat and
+fat.
 
 ## Details element
 

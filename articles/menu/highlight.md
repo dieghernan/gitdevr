@@ -1,4 +1,4 @@
-# Testing syntax highlighter
+# Syntax highlighting
 
 Test how **pkgdown** highlights **R** code:
 
@@ -7,12 +7,10 @@ Test how **pkgdown** highlights **R** code:
 library("knitr")
 library("rmarkdown")
 
-
 library(sf)
 library(jsonlite)
 library(rnaturalearth)
 library(dplyr)
-
 
 df <- fromJSON("https://raw.githubusercontent.com/dieghernan/Country-Codes-and-International-Organizations/master/outputs/Countrycodesfull.json")
 # Identify the Commonwealth acronym.
@@ -23,7 +21,6 @@ kable(
   orgsdb[grep("Common", orgsdb$org_name, fixed = TRUE), ],
   format = "markdown"
 )
-
 
 ISO_memcol <- function(df,
                        orgtosearch) {
@@ -38,7 +35,6 @@ ISO_memcol <- function(df,
 }
 df_org <- ISO_memcol(df, "C")
 
-
 df_org |>
   count(C) |>
   kable(format = "markdown")
@@ -52,7 +48,6 @@ df_org |>
   ) |>
   head() |>
   kable(format = "markdown")
-
 
 testmap <- ne_countries(50,
   "countries",
@@ -78,7 +73,6 @@ ISOCommon <- df_org |>
   )
 tiny <- left_join(tiny, ISOCommon)
 tiny$C <- coalesce(tiny$C, tiny$C_sov)
-
 
 # Project the map.
 testmap_rob <- st_transform(testmap, "+proj=robin")
