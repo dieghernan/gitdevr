@@ -37,7 +37,7 @@ x <- readLines("test.txt")
 x
 ```
 
-![Slices of bacon](bacon.jpg)
+![Close-up of uncooked bacon slices with alternating bands of meat and fat.](bacon.jpg)
 
 ## Details element
 

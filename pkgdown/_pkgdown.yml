@@ -71,12 +71,14 @@ articles:
   - test/short
 
 - title: Quarto features
+  navbar: Quarto
   desc: Explore callouts, diagrams and equations in **Quarto** articles.
   contents:
   - test-quarto
   - test/quarto-features
 
 - title: Interactive content
+  navbar: Interactive
   desc: Try interactive maps, tables and other HTML widgets.
   contents:
   - test/leaflet
@@ -84,7 +86,7 @@ articles:
   - test/widgets
 
 - title: Navigation examples
-  navbar: Navigation examples
+  navbar: Navigation
   desc: Explore how the navigation bar groups articles in a dropdown menu.
   contents:
   - starts_with("menu/")

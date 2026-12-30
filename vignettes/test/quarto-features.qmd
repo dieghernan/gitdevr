@@ -40,6 +40,9 @@ plt.show()
 
 ## Callout blocks
 
+These examples use hand-written HTML to check the template styles. They do not
+rely on **Quarto** converting native callout syntax.
+
 ```{=html}
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -81,8 +84,8 @@ Callouts draw attention to important information, as in this warning.
 <div class="callout-body-container callout-body">
 ```
 
-The callout type provides the expected heading, such as Note, Warning,
-Important, Tip or Caution.
+The HTML heading matches the callout type: Note, Warning, Important, Tip or
+Caution.
 
 ```{=html}
 </div>
@@ -98,8 +101,7 @@ Important, Tip or Caution.
 <div class="callout-body-container callout-body">
 ```
 
-This is an example of a callout with a title. Providing a callout heading is
-optional.
+This HTML callout uses a custom heading. A callout can also omit the heading.
 
 ```{=html}
 </div>
@@ -296,9 +298,9 @@ The output of that inline code cell is {{< contents a-span >}}.
 ## Figures
 
 :::: {#fig-puppies layout="[[50,50], [100]]"}
-![A sketch of a pit bull puppy](pitbull.jpg){#fig-pitbull}
+![A sketch of a pit bull puppy](pitbull.jpg){#fig-pitbull fig-alt="Black-and-white sketch of a seated pit bull puppy facing forward, with its head tilted, floppy ears and large eyes."}
 
-![A sketch of a Shar-Pei puppy](shar-pei.jpg){#fig-shar-pei}
+![A sketch of a shar-pei puppy](shar-pei.jpg){#fig-shar-pei fig-alt="Black-and-white sketch of a seated shar-pei puppy facing forward, with deep folds of skin across its forehead, cheeks, chest and legs."}
 
 ::: {#fig-placeholder}
 {{< placeholder 1000 200>}}
